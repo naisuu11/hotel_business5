@@ -1,0 +1,15 @@
+.unavailable {
+    background-color: #f0f0f0 !important;
+    color: #999;
+}
+.high-discount {
+    background-color: #98fadd !important;
+}
+.original-price {
+    text-decoration: line-through;
+    color: #888;
+}
+.discount-price {
+    color: red;
+    font-weight: bold;
+}
